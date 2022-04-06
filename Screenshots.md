@@ -1,31 +1,40 @@
+## Version 1.4.16
 ### Selecting remote resource
-![http://lh5.ggpht.com/_qGxhLPhk4wE/THQ8O1P5DGI/AAAAAAAAA0o/chDN1gf0NjU/olv-open-remote.png](http://lh5.ggpht.com/_qGxhLPhk4wE/THQ8O1P5DGI/AAAAAAAAA0o/chDN1gf0NjU/olv-open-remote.png)
+![Selecting remote SSH server with private key](screenshots/1.4.16/selecting-remote.png)
 
+### Filter level INFO or higher and highlighting
+![Filter level INFO or higher and highlighting](screenshots/1.4.16/log-table-filter-level-info.png)
 
+### Welcome screen
+![Welcome screen](screenshots/1.4.16/welcome.png)
+
+### Pattern parser editor
+![Pattern parser editor](screenshots/1.4.16/pattern-parser-editor.png)
+
+## Archive of old Versions
 ### Loading logs from network resource
-![http://otroslogviewer.googlecode.com/svn/wiki/screen-loading%20remote.png](http://otroslogviewer.googlecode.com/svn/wiki/screen-loading%20remote.png)
+![Loading logs from network resource](screenshots/old/screen-loading%20remote.png)
 
-
-### Filter level WARNING or higher and highlighting
-![http://lh5.ggpht.com/_qGxhLPhk4wE/TTixTV-fyNI/AAAAAAAAA18/ILCMZ_siOIE/olv-2011-01-20.png](http://lh5.ggpht.com/_qGxhLPhk4wE/TTixTV-fyNI/AAAAAAAAA18/ILCMZ_siOIE/olv-2011-01-20.png)
+### Filter level INFO or higher and highlighting
+![Filter level INFO or higher and highlighting](screenshots/old/screen-filter-mark-row-highlights.png)
 
 ### Automatic markers context menu
-![http://otroslogviewer.googlecode.com/svn/wiki/screen-automatic-markers-menu.png](http://otroslogviewer.googlecode.com/svn/wiki/screen-automatic-markers-menu.png)
+![Automatic markers context menu](screenshots/old/screen-automatic-markers-menu.png)
 
 ### Automatic markers results of run
-![http://otroslogviewer.googlecode.com/svn/wiki/screen-automatic-markers-result.png](http://otroslogviewer.googlecode.com/svn/wiki/screen-automatic-markers-result.png)
+![Automatic markers results of run](screenshots/old/screen-automatic-markers-result.png)
 
 ### Automatic markers editor
-![http://otroslogviewer.googlecode.com/svn/wiki/screen-automatic-markers-editor.png](http://otroslogviewer.googlecode.com/svn/wiki/screen-automatic-markers-editor.png)
+![Automatic markers editor](screenshots/old/screen-automatic-markers-editor.png)
 
 ### Notes added to log events
-![http://otroslogviewer.googlecode.com/svn/wiki/screen-class-filter.png](http://otroslogviewer.googlecode.com/svn/wiki/screen-class-filter.png)
+![Notes added to log events](screenshots/old/screen-class-filter.png)
 
 ### Logs search and highlight results on yellow
-![http://otroslogviewer.googlecode.com/svn/wiki/screen-search-and-highlight.png](http://otroslogviewer.googlecode.com/svn/wiki/screen-search-and-highlight.png)
+![Logs search and highlight results on yellow](screenshots/old/screen-search-and-highlight.png)
 
 ### Soap message formatting and coloring
-![http://otroslogviewer.googlecode.com/svn/wiki/screen-soap-formatting.png](http://otroslogviewer.googlecode.com/svn/wiki/screen-soap-formatting.png)
+![Soap message formatting and coloring](screenshots/old/screen-soap-formatting.png)
 
 ### Filter row with highilight
-![http://otroslogviewer.googlecode.com/svn/wiki/screen-filter-mark-row-highlights.png](http://otroslogviewer.googlecode.com/svn/wiki/screen-filter-mark-row-highlights.png)
+![Filter row with highilight](screenshots/old/screen-filter-mark-row-highlights.png)
