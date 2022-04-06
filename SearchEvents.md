@@ -1,7 +1,7 @@
 # Searching events
 Screenshots below show search toolbar:
 
-![https://raw.githubusercontent.com/otros-systems/otroslogviewer/wiki/screen-toolbar.png](https://raw.githubusercontent.com/otros-systems/otroslogviewer/wiki/screen-toolbar.png) In **Search** field you can specify the text you are looking for. The found text in _details_ view is marked in yellow. Following search methods are provided:
+![screen-toolbar.png](screenshots/old/screen-toolbar.png) In **Search** field you can specify the text you are looking for. The found text in _details_ view is marked in yellow. Following search methods are provided:
   * String contains
   * Regex
   * Query search
@@ -32,7 +32,8 @@ Supported filed identifiers
 //Logsource?
   * MARK
   * NOTE
-  * PROP.[name](key.md)
+  * ` PROP.[name](key.md)`
+
 NOTE: To build expressions using PROP (properties) field identifier, the key being evaluated must be added after the field identifier and a period
 PROP keys are **case sensitive**. PROP.server is not equivalent to PROP.SERVER
 

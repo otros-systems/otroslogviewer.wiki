@@ -15,10 +15,10 @@ Message Colorizer is responsilble for changing fonts and colors of text. It can 
 ## Examples
 
 ### Statckrace colorizer
-![https://raw.githubusercontent.com/otros-systems/otroslogviewer/wiki/screen-message-colorizing-stacktrace.png](https://raw.githubusercontent.com/otros-systems/otroslogviewer/wiki/screen-message-colorizing-stacktrace.png)
+![screen-message-colorizing-stacktrace.png](screenshots/old/screen-message-colorizing-stacktrace.png)
 
 ### SOAP
-![https://raw.githubusercontent.com/otros-systems/otroslogviewer/wiki/screen-soap-formatting.png](https://raw.githubusercontent.com/otros-systems/otroslogviewer/wiki/screen-soap-formatting.png)
+![screen-soap-formatting.png](screenshots/old/screen-soap-formatting.png)
 
 ## Creating custom
   * Custom - base on property file //TODO link
