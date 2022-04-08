@@ -1,10 +1,10 @@
 # Extensions
 
 OtrosLogViewer support a few kind of extenstions.
-  * [Log importers](ImplementLogImporter.md)
-  * [Automatic markers](ImplementingAutomaticLogMarker.md)
-  * [Log filters](ImplementingLogFilter.md)
-  * [Message formatters](ImplementingMessageFormatter.md)
+  * [Log importers](ImplementLogImporter)
+  * [Automatic markers](ImplementingAutomaticLogMarker)
+  * [Log filters](ImplementingLogFilter)
+  * [Message formatters](ImplementingMessageFormatter)
   * [ImplementingMessageColorizer Message colorizer
 
 ## How to install

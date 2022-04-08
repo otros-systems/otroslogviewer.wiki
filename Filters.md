@@ -19,4 +19,4 @@ You can ignore some classes/packages you do not want to see.
 
 
 ## Creating custom filter
-See [Implementing log filter](ImplementingLogFilter.md).
+See [Implementing log filter](ImplementingLogFilter).

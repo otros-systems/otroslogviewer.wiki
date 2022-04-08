@@ -18,7 +18,7 @@ You can mark events _manually_ in three ways:
   * Mark all search results
 ### Creating an automatic marker
 You can create your own automatic marker. There are three ways to do it:
-  * Create "String marker" using ["Markers editor"](CreatingStringOrRegularExpressionMarkers.md).
-  * Create "Regular expression marker" using ["Markers editor"](CreatingStringOrRegularExpressionMarkers.md)
+  * Create "String marker" using ["Markers editor"](CreatingStringOrRegularExpressionMarkers).
+  * Create "Regular expression marker" using ["Markers editor"](CreatingStringOrRegularExpressionMarkers)
   * Java based code.
 

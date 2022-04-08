@@ -55,7 +55,7 @@ public Icon getIcon();
 
 &lt;TD&gt;
 
-[<-- Implementing custom filters](ImplementingLogFilter.md)
+[<-- Implementing custom filters](ImplementingLogFilter)
 
 
 &lt;/TD&gt;
@@ -64,7 +64,7 @@ public Icon getIcon();
 
 &lt;TD align="right"&gt;
 
-[Implementing custom message formatter -->](ImplementingMessageFormatter.md)
+[Implementing custom message formatter -->](ImplementingMessageFormatter)
 
 
 &lt;/TD&gt;
