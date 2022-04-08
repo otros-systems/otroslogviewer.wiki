@@ -11,6 +11,9 @@
 ### Pattern parser editor
 ![Pattern parser editor](screenshots/1.4.16/pattern-parser-editor.png)
 
+### Add a note to a logging line
+![Add a note to a line](screenshots/1.4.16/log-table-edit-notes.png)
+
 ## Archive of old Versions
 ### Loading logs from network resource
 ![Loading logs from network resource](screenshots/old/screen-loading%20remote.png)
