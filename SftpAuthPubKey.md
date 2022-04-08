@@ -1,10 +1,12 @@
 # Introduction
 
-Hack to authorize user by public key
+If you use the sftp protocol you can add your openssh public key to a remote ssh server and use your private key to authenticate.
 
-# Details
-To connect SFTP using public key authorization you have to:
-  1. Your key have toPrepare your key, it have to be without paraphrase. Passphrase can be removed by command: `'$ssh-keygen -p -P passphrase -f keyfile'`
-  1. In start script set variable "-Dvfs.Identities" with path to your key
+## Simple private key
+If you select a ssh key in the open dialog of a sftp location the password field is used for the private key. 
 
+![Selecting remote SSH server with private key](screenshots/1.4.16/selecting-remote.png)
 
+## Pageant
+On Windows system you can use pageant to store and unlock private keys. 
+If pageant is started with private keys they will be loaded automatically   
