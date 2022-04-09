@@ -5,6 +5,14 @@
 ### Filter level INFO or higher and highlighting
 ![Filter level INFO or higher and highlighting](screenshots/1.4.16/log-table-filter-level-info.png)
 
+### Open a logfile
+![Open a logfile](screenshots/1.4.16/open-logfile.png)
+
+### Select a log parser
+If more than one parser can parse a logfile you can select a parser
+
+![Select a log parser](screenshots/1.4.16/select-log-parser.png)
+
 ### Welcome screen
 ![Welcome screen](screenshots/1.4.16/welcome.png)
 
