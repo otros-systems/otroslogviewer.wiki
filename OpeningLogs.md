@@ -62,6 +62,7 @@ If you select a ssh key in the open dialog of a sftp location the password field
 On Windows system you can use pageant to store and unlock private keys.
 If pageant is started with private keys they will be loaded automatically
 
+<a name="open-logfiles-from-socket"/>
 ## Open logfiles from socket
 OtrosLogViewer is able to receive log events on socket. Port and log format can be choosen. Many sockets with different log format can be opened, all events will be imported into one view.
 
