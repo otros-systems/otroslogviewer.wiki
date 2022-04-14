@@ -15,7 +15,7 @@ It's a tool for interactive, not unattended, log monitoring.
   * [Provides log filters and pluginnable log filters](Filters)
   * [Enables logs highlighting. Automatic log highlightings based on string match, regular expression or custom Java code](MarkingEvents)
   * Provides pluginnable log parsers
-  * [Enables listening on a socket](OpeningLogs#-open-logfiles-from-socket)
+  * [Enables listening on a socket](OpeningLogs#open-logfiles-from-socket)
   * [Adds notes to a log event](Notes)
   * [Saves and loads log investigation with marks and notes](SavingLoadingLogInvestigation)
 
