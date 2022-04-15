@@ -6,10 +6,10 @@ OtrosLogViewer supports marking (highlighting) log events with the predefinied c
 _Automatic markers_ search all visible events and mark the matching ones. Also they mark incoming events in tailing mode. You can access them in two ways:
   * Context menu of events table (right click on the table or Context menu key)
 
-> ![screen-automatic-markers-menu.png](screenshots/old/screen-automatic-markers-menu.png)
+> ![screen-automatic-markers-menu.png](screenshots/1.4.16/automatic-markers-menu.png)
 
   * Select automatic marker for incoming events in tailing mode
-> ![screen-tailing.png](screenshots/old/screen-tailing.png)
+> ![screen-tailing.png](screenshots/1.4.16/mark-incoming-events.png)
 
 ### Manual marking
 You can mark events _manually_ in three ways:

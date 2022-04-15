@@ -1,7 +1,7 @@
 # Searching events
 Screenshots below show search toolbar:
 
-![screen-toolbar.png](screenshots/old/screen-toolbar.png) In **Search** field you can specify the text you are looking for. The found text in _details_ view is marked in yellow. Following search methods are provided:
+![screen-toolbar.png](screenshots/1.4.16/toolbar.png) In **Search** field you can specify the text you are looking for. The found text in _details_ view is marked in yellow. Following search methods are provided:
   * String contains
   * Regex
   * Query search
