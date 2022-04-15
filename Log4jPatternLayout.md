@@ -142,7 +142,7 @@ Here is the complete, working `*.pattern` file to load it using `rePattern`.  Yo
 
 ```
 name=rePattern emulating Simple Log4j pattern
-description=Example from https://code.google.com/p/otroslogviewer/wiki/Log4jPatternLayout
+description=Example from https://github.com/otros-systems/otroslogviewer/wiki/Log4jPatternLayout
 
 type=log4j
 rePattern=(\\S+ \\S+) (\\S+) +\\[([^\\]]+)\\] (\\S+) \\(([^:]+):(\\d+)\\) - (.+)
