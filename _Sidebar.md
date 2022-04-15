@@ -1,5 +1,5 @@
   * [Introduction](home)
-  * [Requirements and installation](RequirementsAndInstallation)
+  * [Installation](Installation)
   * [Opening logs](OpeningLogs)
     * [Importing from Http/Https using drag and drop](ImportUsingHttpAndDnd)
   * [Log parsers](LogParser)
