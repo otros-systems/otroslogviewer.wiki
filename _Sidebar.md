@@ -22,6 +22,7 @@
     * [Implementing custom log importer](ImplementLogImporter)
     * [Implementing custom message formatter](ImplementingMessageFormatter)
     * [Implementing custom message colorizer](ImplementingMessageColorizer)
+  * [Developing on OtrosLogViewer](DevelopingOnOtrosLogViewer) 
   * [Experimental features](ExperimentalFeatures)
   * [Limitations](Limitations)
   * [Video](Video)
