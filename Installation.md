@@ -1,18 +1,12 @@
 ## Requirements
 
-Minimum **Java Runtime Environment Version 8** is required to run OtrosLogViewer.
+Minimum **Java Runtime Environment Version 21** is required to run OtrosLogViewer.
 
-**Windows**
-
-But you can download a current LTS Java Release (Java 17 tested) from [https://adoptium.net](https://adoptium.net)
-
-**Linux**
-
-Use the OpenJdk delivered by distribution.
+[Download Java 21 Adoptium](https://adoptium.net/de/temurin/releases?version=21&package=jre&arch=any&os=any)
 
 ## Download
 
-You can download OtrosLogViewer (olv-1.4.x.zip) from GitHub: [Current releases](https://github.com/otros-systems/otroslogviewer/releases/latest/)
+You can download OtrosLogViewer from GitHub: [Current releases](https://github.com/otros-systems/otroslogviewer/releases/latest/)
 
 ## Installation
 
@@ -31,9 +25,3 @@ If you want to run OtrosLogViewer for batch processing you have to run olv-batch
 |Bookmarks      |$HOME/.otroslogviewer/vfsFavorites.xml         |The location favorites in the file open dialog|
 |connections    |$HOME/.otrosvfsbrowser/auth.xml                |The remote connection information (host, username, password...)
 
-## Archive of older Versions
-
-Before this project was migrated to github it was hosted on sourceforge: 
-[Older Versions](https://sourceforge.net/projects/otroslogviewer/files/)
-
-If you want to use Java 6, you must download [OtrosLogViewer in Version 1.3.2](https://sourceforge.net/projects/otroslogviewer/files/v1.3.2/olv-1.3.2.zip/download)
