@@ -7,40 +7,9 @@ How to parse log4j pattern layout
 
 # Details
 
-There are several ways to parse log4j log messages:
-  1. Using the new log4j-native parser
+There are two ways to parse log4j log messages:
   1. Using the log4j PatternLayout parser
   1. Using the rePattern parser
-
-# The log4j-native parser
-
-The simplest way is to create a log4j-native parser.
-  1. Create _filename_.pattern file in the ./plugins/logimporters/ directory.
-  1. Edit the file.
-  1. Add the 'type' property and set its value to 'log4j-native'.
-  1. Specify the parser name by adding the 'name' property.
-  1. Specify the description (used as _tooltip_) by adding the 'description ' property.
-  1. Specify the conversionPattern property by copying the conversionPattern used in the log4j configuration file. The following fields are parsed:
-    * %c, %C : Class
-    * %d : Timestamp
-    * %F : File
-    * %L : Line
-    * %m : Message
-    * %M : Method
-    * %n : new line
-    * %p : Level
-    * %t : Thread
-    * %x : NDC
-  1. The date format is parsed according to the PatternLayout specification.
-
-## Examples:
-
-File for parsing log4j pattern "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5p [%t] %c: %m%n":
-```
-type=log4j-native
-conversionPattern=%d{yyyy-MM-dd HH:mm:ss.SSS} %-5p [%t] %c: %m%n
-name=Log4j-pattern: %d{yyyy-MM-dd HH:mm:ss.SSS} %-5p [%t] %c: %m%n
-```
 
 # The log4j PatternLayout parser
 
