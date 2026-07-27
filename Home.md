@@ -3,7 +3,7 @@
 OtrosLogViewer is software for analyzing an application's logs and stack traces.
 It's a tool for interactive, not unattended, log monitoring.
 
-![log file screen](screenshots/1.4.16/log-table-filter-level-info.png)
+<img width="1476" height="1161" alt="log file screen" src="https://github.com/user-attachments/assets/955501bd-5e44-4eb1-aecd-97fd876e8343" />
 
 ## First steps
 * [Installation](Installation)
