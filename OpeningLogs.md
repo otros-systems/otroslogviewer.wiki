@@ -3,14 +3,11 @@ remote file systems ([supported file systems](http://commons.apache.org/vfs/file
 
 ## Open one logfile
 If you start otros you can open a log file on welcome screen or by File menu.
-![Open menu on welcome screen](screenshots/1.4.16/open-menu-on-welcome.png)
+<img alt="Open menu on welcome screen" src="https://github.com/user-attachments/assets/174cbf64-0987-4dbe-8b41-9a5560058246" />
 
 With the file chooser you can browse to your log files, have a look on the preview, filter files and store favorites.
 ![](screenshots/1.4.16/open-logfile.png)
 If the file is parsable for otros your see the info "Can parse <logfilename>".
-
-
-
 
 ## Merge more than one logfile together
 
